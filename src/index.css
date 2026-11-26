@@ -103,3 +103,10 @@ input[type="number"] {
   -moz-appearance: textfield;
   appearance: textfield;
 }
+
+.basic-input {
+  @apply pb-3 px-4 border-b border-neutral-400 aria-invalid:border-red-500 preset-4-r  placeholder:text-neutral-900/50 aria-invalid:placeholder:text-red-500/50 aria-invalid:text-red-500 text-neutral-900;
+}
+.basic-label {
+  @apply flex items-center gap-2 md:flex-col md:items-start md:basis-60 preset-4-r text-neutral-900 aria-invalid:text-red-500;
+}
