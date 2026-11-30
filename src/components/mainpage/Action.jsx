@@ -1,6 +1,6 @@
 import Button from "../reusable/Button";
 
-export default function CtaSection() {
+export default function Action() {
   return (
     <section className="relative h-82 md:h-68 xl:h-60 overflow-hidden flex items-center">
       <picture>
