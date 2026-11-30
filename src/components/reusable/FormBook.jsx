@@ -232,7 +232,8 @@ export default function FormBook() {
             onChange={handleChange}
             aria-invalid={!!errors.time}
             aria-describedby={errors.time ? "time-error" : undefined}
-            className="basic-input w-[40%] md:basis-24"
+            className="basic-input w-[40%] md:basis-24 
+            "
           >
             <option value="AM">AM</option>
             <option value="PM">PM</option>

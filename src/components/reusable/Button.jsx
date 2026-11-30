@@ -2,8 +2,8 @@ import { Link } from "react-router";
 
 export default function Button({ type }) {
   return (
-    <button className={`btn ${type}`}>
-      <Link to="/book">book a table</Link>
-    </button>
+    <Link to="/book">
+      <button className={`btn ${type}`}>book a table</button>
+    </Link>
   );
 }
