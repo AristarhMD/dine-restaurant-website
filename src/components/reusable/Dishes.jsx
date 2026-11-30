@@ -3,9 +3,10 @@ import { Fragment } from "react";
 export default function Dishes() {
   const data = [
     {
-      mobileImgPath: "/images/menu/salmon-mobile.jpg",
+      mobileImgPath:
+        "/images/menu/salmon-mobile.jpg 1x, /images/menu/salmon-mobile@2x.jpg 2x",
       tabletImgPath:
-        "/images/menu/salmon-desktop-tablet.jpg, /images/menu/salmon-desktop-tablet@2x.jpg",
+        "/images/menu/salmon-desktop-tablet.jpg 1x, /images/menu/salmon-desktop-tablet@2x.jpg 2x",
       imgAlt: "Photo of the fish dish",
       header: "Seared Salmon Fillet",
       text: "Our locally sourced salmon served with a refreshing buckwheat summer salad.",
@@ -13,7 +14,7 @@ export default function Dishes() {
     {
       mobileImgPath: "/images/menu/beef-mobile.jpg",
       tabletImgPath:
-        "/images/menu/beef-desktop-tablet.jpg, /images/menu/beef-desktop-tablet@2x.jpg",
+        "/images/menu/beef-desktop-tablet.jpg 1x, /images/menu/beef-desktop-tablet@2x.jpg 2x",
       imgAlt: "Photo of the beef dish",
       header: "Rosemary Filet Mignon",
       text: "Our prime beef served to your taste with a delicious choice of seasonal sides.",
@@ -21,7 +22,7 @@ export default function Dishes() {
     {
       mobileImgPath: "/images/menu/chocolate-mobile.jpg",
       tabletImgPath:
-        "/images/menu/chocolate-desktop-tablet.jpg, /images/menu/chocolate-desktop-tablet@2x.jpg",
+        "/images/menu/chocolate-desktop-tablet.jpg 1x, /images/menu/chocolate-desktop-tablet@2x.jpg 2x",
       imgAlt: "Photo of the chocolate dessert",
       header: "Summer Fruit Chocolate Mousse",
       text: "Creamy mousse combined with summer fruits and dark chocolate shavings.",

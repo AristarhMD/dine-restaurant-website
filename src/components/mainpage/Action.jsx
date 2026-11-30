@@ -6,14 +6,15 @@ export default function Action() {
       <picture>
         <source
           media="(min-width: 1280px)"
-          srcSet="/images/booking/hero-bg-desktop.jpg, /images/booking/hero-bg-desktop@2x.jpg"
+          srcSet="/images/booking/hero-bg-desktop.jpg 1x, /images/booking/hero-bg-desktop@2x.jpg 2x"
         />
         <source
           media="(min-width: 768px)"
-          srcSet="/images/booking/hero-bg-tablet.jpg, /images/booking/hero-bg-tablet@2x.jpg"
+          srcSet="/images/booking/hero-bg-tablet.jpg 1x, /images/booking/hero-bg-tablet@2x.jpg 2x"
         />
         <img
           src="/images/booking/hero-bg-mobile.jpg"
+          srcSet="/images/booking/hero-bg-mobile.jpg 1x, /images/booking/hero-bg-mobile@2x.jpg 2x"
           alt="Photo of the dishes"
           className="absolute w-full top-0 left-0 object-cover object-center -z-1"
         />

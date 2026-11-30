@@ -3,6 +3,7 @@ import Rectangle from "../reusable/Rectangle.jsx";
 import LinesBlock from "../reusable/LinesBlock.jsx";
 
 import enjoyMob from "../../assets/images/homepage/enjoyable-place-mobile.jpg";
+import enjoyMobx2 from "../../assets/images/homepage/enjoyable-place-mobile@2x.jpg";
 import enjoyTab from "../../assets/images/homepage/enjoyable-place-tablet.jpg";
 import enjoyTabx2 from "../../assets/images/homepage/enjoyable-place-tablet@2x.jpg";
 import enjoyDesk from "../../assets/images/homepage/enjoyable-place-desktop.jpg";
@@ -28,15 +29,16 @@ export default function Presentation() {
           <picture>
             <source
               media="(min-width:1280px )"
-              srcSet={`${enjoyDesk}, ${enjoyDeskx2}`}
+              srcSet={`${enjoyDesk} 1x, ${enjoyDeskx2} 2x`}
             />
             <source
               media="(min-width:768px )"
-              srcSet={`${enjoyTab}, ${enjoyTabx2}`}
+              srcSet={`${enjoyTab} 1x, ${enjoyTabx2} 2x`}
             />
             <img
               src={enjoyMob}
-              alt="Photo of mountains with river and sheeps"
+              srcSet={`${enjoyMob} 1x, ${enjoyMobx2} 2x`}
+              alt="Photo of the chef pouring some sauce on the dish"
               loading="lazy"
               className="shadow-presentation object-cover object-center xl:h-180 xl:basis-135 relative"
             />
@@ -64,11 +66,11 @@ export default function Presentation() {
           <picture className="relative">
             <source
               media="(min-width:1280px )"
-              srcSet={`${locallyDesk}, ${locallyDeskx2}`}
+              srcSet={`${locallyDesk} 1x, ${locallyDeskx2} 2x`}
             />
             <source
               media="(min-width:768px )"
-              srcSet={`${locallyTab}, ${locallyTabx2}`}
+              srcSet={`${locallyTab} 1x, ${locallyTabx2} 2x`}
             />
             <img
               src={locallyMob}

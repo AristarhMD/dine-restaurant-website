@@ -23,11 +23,11 @@ function validate(booking) {
   }
 
   if (DATA_INPUTS.some((field) => isEmpty(booking[field]))) {
-    errors.date = "This field is incomplet";
+    errors.date = "This field is incomplete";
   }
 
   if (TIME_INPUTS.some((field) => isEmpty(booking[field]))) {
-    errors.time = "This field is incomplet";
+    errors.time = "This field is incomplete";
   }
 
   return errors;
@@ -150,7 +150,7 @@ export default function FormBook() {
       <div className="flex flex-col mb-5 md:flex-row gap-2 w-full md:justify-between">
         <label
           htmlFor="month"
-          aria-invalid={!!errors.email}
+          aria-invalid={!!errors.date}
           className="basic-label"
         >
           Pick a date
@@ -167,6 +167,8 @@ export default function FormBook() {
             aria-invalid={!!errors.date && isEmpty(booking.month)}
             aria-describedby={errors.date ? "date-error" : undefined}
             className="basic-input w-[30%] md:basis-20"
+            min={1}
+            max={12}
           />
           <input
             type="number"
@@ -178,6 +180,8 @@ export default function FormBook() {
             aria-invalid={!!errors.date && isEmpty(booking.day)}
             aria-describedby={errors.date ? "date-error" : undefined}
             className="basic-input w-[30%] md:basis-20"
+            min={1}
+            max={31}
           />
           <input
             type="number"
@@ -189,6 +193,7 @@ export default function FormBook() {
             aria-invalid={!!errors.date && isEmpty(booking.year)}
             aria-describedby={errors.date ? "date-error" : undefined}
             className="basic-input w-[40%] md:basis-24"
+            min={2026}
           />
         </div>
       </div>
@@ -213,6 +218,8 @@ export default function FormBook() {
             aria-invalid={!!errors.time && isEmpty(booking.hour)}
             aria-describedby={errors.time ? "time-error" : undefined}
             className="basic-input w-[30%] md:basis-20"
+            min={1}
+            max={12}
           />
           <input
             type="number"
@@ -224,6 +231,8 @@ export default function FormBook() {
             aria-invalid={!!errors.time && isEmpty(booking.minute)}
             aria-describedby={errors.time ? "time-error" : undefined}
             className="basic-input w-[30%] md:basis-20"
+            min={0}
+            max={59}
           />
           <select
             name="partOfDay"
@@ -260,6 +269,8 @@ export default function FormBook() {
             value={booking.person}
             onChange={handleChange}
             className="text-center w-full"
+            readOnly
+            aria-label="Number of the persons for the table"
           />
           <button
             type="button"
@@ -276,7 +287,7 @@ export default function FormBook() {
           </button>
         </div>
         <span className="invisible preset-8 text-red-500">
-          This field is incomplet
+          This field is incomplete
         </span>
       </div>
       <button className="btn-book btnTThree">make reservation</button>

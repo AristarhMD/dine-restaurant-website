@@ -24,7 +24,7 @@ export default function SliderSection() {
         "/images/slider/special-events-tablet.jpg , /images/slider/special-events-tablet@2x.jpg ",
       deskImg:
         "/images/slider/special-events-desktop.jpg , /images/slider/special-events-desktop@2x.jpg",
-      altText: "Photo of the friends reniunion around the table.",
+      altText: "Photo of the friends reunion around the table.",
       header: "Special Events",
       content:
         "Whether it’s a romantic dinner or special date you’re celebrating with others we’ll look after you. We’ll be sure to mark your special date with an unforgettable meal.",
@@ -36,7 +36,7 @@ export default function SliderSection() {
       deskImg:
         "/images/slider/social-events-desktop.jpg , /images/slider/social-events-desktop@2x.jpg",
       altText:
-        "Photo of the table with food and an group of firends that eat together.",
+        "Photo of the table with food and an group of friends that eat together.",
       header: "Social Events",
       content:
         "Are you looking to have a larger social event? No problem! We’re more than happy to cater for big parties. We’ll work with you to make your event a hit with everyone.",
@@ -56,9 +56,14 @@ export default function SliderSection() {
           <div
             className="flex "
             style={{ transform: `translateX(-${activeSlide * 100}%)` }}
+            role="tab"
           >
             {data.map((slide, idx) => (
-              <div className="w-full shrink-0 relative" key={idx}>
+              <div
+                className="w-full shrink-0 relative"
+                key={idx}
+                aria-selected={idx === activeSlide}
+              >
                 <picture>
                   <source media="(min-width: 1280px)" srcSet={slide.deskImg} />
                   <source media="(min-width: 768px)" srcSet={slide.tabImg} />
